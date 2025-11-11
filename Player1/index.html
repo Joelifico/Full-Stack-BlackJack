@@ -1,0 +1,35 @@
+<!doctype html>
+
+<html lang="en" >
+    <head>
+        <title>
+            Blackjack Main page
+        </title>
+        <link href ="assets/style/index.css"rel ="stylesheet" type="text/css" >
+
+    </head>
+    <body>
+        <h1>Welcome to my blackjack  </h1>
+        <p>Please, insert your username and hit the Play button</p>
+        <div id= "square">
+        <form method ='get' action="gameplay.html" target ="_blank" id = "Form1">    
+            <label for= "Username_ID">Username: </label>
+            <input type= "text" id="Username_ID" name = "username"pattern="[A-za-z]{4,20}" autocomplete="off" required ><br>
+            <button type = 'submit'> Play!</button>
+        </form>
+        </div>
+        <div id ="Table_score">
+            <table id ="Highest_scores">
+                <tr>
+                    <th>Username</th>
+                    <th>Score</th>
+                </tr>
+                <tr>
+                    
+                </tr>
+            </table>
+        </div>
+       
+    <script src="./assets/js/highestscore.js"></script>
+    </body>
+</html>

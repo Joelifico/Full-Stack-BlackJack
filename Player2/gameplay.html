@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Blackjack I</title>
+      
+        <link href="assets/style/cardstyle.css" rel="stylesheet" type="text/css"/>
+        <link href ="assets/style/gameplay.css" rel ="stylesheet"type="text/css">
+        <script src="assets/js/view.js" type="text/javascript"></script>
+        <script src="assets/js/jquery-3.7.1.min.js"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap" rel="stylesheet">
+          
+    </head>
+    <body class ="playwrite-gb-s-unique">
+    	Blackjack Game<br>
+        <div id ="Whole_board">
+            <div class = "GameSpace">
+            <div id= "DealerSpace">
+                <p id = 'dealerName'> Dealer: </p>
+                <!-- -->
+                <div class="card_deck" id="facedown"></div>
+            </div>
+            <!---->
+            <div id="userSpace"></div>
+            </div>
+            <div class = "container">
+                <div id='walletDiv'></div>
+                <div id ="betAmount"></div>
+                <div id = 'controlWindow'></div>
+            </div>
+        <!-- Here i will place the dealer cards-->
+            <div class ="btns">
+                <button class = "play_buttons" id="hit">Hit!</button>
+                <button class = 'play_buttons'id="deal">Deal!</button>
+                <button class = "play_buttons"id="increment_bet">Increment Bet</button>
+                <button class = "play_buttons"id="push">Push!</button>
+                <button class = "play_buttons"id="decrement_bet">Decrement Bet</button>
+                <button class = "play_buttons"id="reset">Reset!</button>
+                <button class = "play_buttons"id="stay">Stay!</button>    
+            </div>
+        </div>
+        <div id="POV2player">
+            <h6 id="P2tittle">Player 2</h6>
+        </div>
+        
+        <script src="assets/js/models.js" type="text/javascript"></script> 
+        <script src="assets/js/app.js" type="text/javascript"></script>
+        <script src="http://127.0.0.1:3000/socket.io/socket.io.js" type="text/javascript"></script>
+        <script src="assets/js/listeners.js" type="text/javascript"></script> 
+        
+        
+        
+    </body>
+</html>
+
+

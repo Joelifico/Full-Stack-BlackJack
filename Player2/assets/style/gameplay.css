@@ -1,0 +1,100 @@
+#dealerName{
+    font-size: 20px;
+    text-align: center;
+}
+#username{
+    font-size: 20px;
+    text-align: center;
+}
+#userSpace, #DealerSpace {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-items: center;
+    border: solid black;
+    padding: 12px;
+   width: 90%;
+   min-height: 100px; /* Ensure the div grows as needed */
+   min-width: 300px;
+}
+.play_buttons{
+    
+    font-size: 20px; 
+    padding:15px 30px;
+    border-width: 4px;
+    border-radius: 35px;
+    font-weight: bold;
+    font-family: "Playwrite GB S", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+#push:active{
+    font-size: 50px;
+}
+
+body{
+    background-color: greenyellow;
+}
+#betAmount{
+    
+    text-align: center;
+    padding: 5px;
+    font-size: 25px;
+    
+
+}
+#controlWindow{
+    text-align: right; /* Align text to the right */
+    padding: 5px;
+    font-size: 25px;
+}
+#walletDiv{
+    /*display: flex;
+    flex-direction: row;
+    justify-content: left;
+    padding: 5px;
+   
+    justify-content: flex-start;
+    */
+    font-size: 25px;
+    justify-content: space-between;
+    align-items: left;
+    padding: 10px;
+}
+.btns{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 12px;
+    font-size: 40px;
+}
+
+
+.playwrite-gb-s-unique{
+  font-family: "Playwrite GB S", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+  .container {
+    display: flex;
+    justify-content: space-between; /* Distribute space between items */
+    align-items: center; /* Align items vertically in the center */
+    padding: 10px;
+}
+#P2tittle{
+    font-size: 12px;
+    text-align: center;
+    margin: 3px;
+    padding:3px;
+}
+#POV2player{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 12px;
+    font-size: 40px;
+    border: solid black;
+}
